@@ -45,7 +45,7 @@
       var name=document.getElementById('fName').value.trim(),mail=document.getElementById('fEmail').value.trim();
       var sub='Enquiry: '+need.value;
       built='Hi Luyolo,\n\n'+msg.value.trim()+'\n\nWhat I need: '+need.value+'\nName: '+name+'\nEmail: '+mail+'\n';
-      var endpoint='';
+      var endpoint='https://formspree.io/f/mrpqnzda';
       var fb=document.getElementById('fb'),sent=document.getElementById('sent');
       if(!endpoint){
         fb.hidden=false;
